@@ -1,7 +1,4 @@
-from langgraph.graph import StateGraph
-
-def main() -> None:
-    print("Hello from langgraph-learn!")
+from langgraph_learn.hello_grap import main
 
 if __name__ == "__main__":
-    main()
+    print(main())
